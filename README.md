@@ -137,17 +137,6 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ---
 
-## 🧩 LeetCode Journey
-
-<p align="center">
-  <img
-    src="https://leetcard.jacoblin.cool/soniyabj?theme=dark&font=Karla&ext=heatmap"
-    alt="LeetCode Statistics"
-  />
-</p>
-
----
-
 ## 🏆 GitHub Achievements
 
 <p align="center">
