@@ -151,6 +151,24 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
   />
 </p>
 
+
+
+
+---
+
+## 📊 GitHub Activity Overview
+
+<p align="center">
+  <img
+    src="assets/github-activity-radar.svg"
+    width="100%"
+    alt="GitHub Activity Overview"
+  />
+</p>
+
+---
+
+
 ------
 ## ☕ Support
 
