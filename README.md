@@ -110,7 +110,7 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
   />
 </p> 
 
-<p align="center">
+<!-- <p align="center">
   <img
     src="https://github-stats-extended.vercel.app/api?username=soniyabj&show_icons=true&theme=tokyonight&hide_border=true&card_width=420&line_height=35"
     width="48%"
@@ -121,7 +121,7 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
     width="48%"
     alt="Top Languages"
   />
-</p>
+</p> -->
 
 ---
 
@@ -169,14 +169,14 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 ---
 
 
-<div align="center">
+<div align="lest">
 
 <a href="https://www.buymeacoffee.com/">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me a Coffee"/>
 </a>
 
 </div>
-<div align="center">
+<div align="left">
 
 ### ✨ Learn. Build. Innovate. Repeat.
 *Learning continuously, building consistently, and growing every day.*
