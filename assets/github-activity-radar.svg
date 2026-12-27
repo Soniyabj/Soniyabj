@@ -1,25 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="600" height="350" viewBox="0 0 600 350">
-<rect width="100%" height="100%" fill="#0d1117"/>
-<line x1="20" y1="12" x2="580" y2="12" stroke="#30363d"/>
-<polygon points="300.0,148.8 326.2,175.0 300.0,201.2 273.8,175.0" fill="none" stroke="#30363d" stroke-width="1"/>
-<polygon points="300.0,122.5 352.5,175.0 300.0,227.5 247.5,175.0" fill="none" stroke="#30363d" stroke-width="1"/>
-<polygon points="300.0,96.2 378.8,175.0 300.0,253.8 221.2,175.0" fill="none" stroke="#30363d" stroke-width="1"/>
-<polygon points="300.0,70.0 405.0,175.0 300.0,280.0 195.0,175.0" fill="none" stroke="#30363d" stroke-width="1"/>
-<line x1="300" y1="175" x2="300.0" y2="70.0" stroke="#30363d"/>
-<line x1="300" y1="175" x2="405.0" y2="175.0" stroke="#30363d"/>
-<line x1="300" y1="175" x2="300.0" y2="280.0" stroke="#30363d"/>
-<line x1="300" y1="175" x2="195.0" y2="175.0" stroke="#30363d"/>
-<polygon points="300.0,83.7 310.5,175.0 300.0,176.1 298.9,175.0" fill="#39d353" fill-opacity="0.20" stroke="#39d353" stroke-width="2"/>
-<text x="300" y="28" fill="#8b949e" font-size="12" text-anchor="middle">87%</text>
-<text x="300" y="43" fill="#c9d1d9" font-size="12" text-anchor="middle">Commits</text>
-<text x="445" y="179" fill="#8b949e" font-size="12" text-anchor="start">10%</text>
-<text x="445" y="179" fill="#c9d1d9" font-size="12" text-anchor="start">Pull Requests</text>
-<text x="300" y="325" fill="#8b949e" font-size="12" text-anchor="middle">1%</text>
-<text x="300" y="340" fill="#c9d1d9" font-size="12" text-anchor="middle">Issues</text>
-<text x="155" y="179" fill="#8b949e" font-size="12" text-anchor="end">1%</text>
-<text x="155" y="179" fill="#c9d1d9" font-size="12" text-anchor="end">Code Reviews</text>
-<circle cx="300.0" cy="83.7" r="3.5" fill="#39d353" stroke="#c9ffd4" stroke-width="1"/>
-<circle cx="310.5" cy="175.0" r="3.5" fill="#39d353" stroke="#c9ffd4" stroke-width="1"/>
-<circle cx="300.0" cy="176.1" r="3.5" fill="#39d353" stroke="#c9ffd4" stroke-width="1"/>
-<circle cx="298.9" cy="175.0" r="3.5" fill="#39d353" stroke="#c9ffd4" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="745" height="342" viewBox="0 0 745 342">
+<rect x="1" y="1" width="743" height="340" rx="7" fill="#0d1117" stroke="#30363d"/>
+<rect x="16" y="17" width="102" height="32" rx="6" fill="#0d1117" stroke="#30363d"/>
+<circle cx="32" cy="33" r="10" fill="#161b22" stroke="#30363d"/>
+<text x="32" y="37" font-size="12" text-anchor="middle" fill="#c9d1d9" font-weight="bold">S</text>
+<text x="48" y="37" font-size="12" font-weight="bold" fill="#c9d1d9">@Soniyabj</text>
+<line x1="372" y1="64" x2="372" y2="326" stroke="#30363d" stroke-width="1"/>
+<text x="16" y="94" fill="#c9d1d9" font-size="14">Activity overview</text>
+<text x="16" y="122" fill="#8b949e" font-size="11">Contributed to</text>
+<a xlink:href="https://github.com/jantimon/html-webpack-plugin" target="_blank"><text x="35" y="151" font-size="11" fill="#58a6ff">jantimon/html-webpack-plugin</text></a>
+<circle cx="22" cy="147" r="2.5" fill="#8b949e"/>
+<a xlink:href="https://github.com/firstcontributions/first-contributions" target="_blank"><text x="35" y="172" font-size="11" fill="#58a6ff">firstcontributions/first-contributions</text></a>
+<circle cx="22" cy="168" r="2.5" fill="#8b949e"/>
+<a xlink:href="https://github.com/samarth-p/College-ERP" target="_blank"><text x="35" y="193" font-size="11" fill="#58a6ff">samarth-p/College-ERP</text></a>
+<circle cx="22" cy="189" r="2.5" fill="#8b949e"/>
+<a xlink:href="https://github.com/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub" target="_blank"><text x="35" y="214" font-size="11" fill="#58a6ff">ibm-developer-skills-network/mcino-Intro...</text></a>
+<circle cx="22" cy="210" r="2.5" fill="#8b949e"/>
+<a xlink:href="https://github.com/chandansgowda/learn-git-in-kannada" target="_blank"><text x="35" y="235" font-size="11" fill="#58a6ff">chandansgowda/learn-git-in-kannada</text></a>
+<circle cx="22" cy="231" r="2.5" fill="#8b949e"/>
+<a xlink:href="https://github.com/kit29-25bad132/Smart_Event_Management" target="_blank"><text x="35" y="256" font-size="11" fill="#58a6ff">kit29-25bad132/Smart_Event_Management</text></a>
+<circle cx="22" cy="252" r="2.5" fill="#8b949e"/>
+<polygon points="555.00,183.50 576.50,205.00 555.00,226.50 533.50,205.00" fill="none" stroke="#30363d" stroke-width="1"/>
+<polygon points="555.00,162.00 598.00,205.00 555.00,248.00 512.00,205.00" fill="none" stroke="#30363d" stroke-width="1"/>
+<polygon points="555.00,140.50 619.50,205.00 555.00,269.50 490.50,205.00" fill="none" stroke="#30363d" stroke-width="1"/>
+<polygon points="555.00,119.00 641.00,205.00 555.00,291.00 469.00,205.00" fill="none" stroke="#30363d" stroke-width="1"/>
+<line x1="555" y1="205" x2="555.00" y2="119.00" stroke="#39d353" stroke-width="1.5"/>
+<line x1="555" y1="205" x2="641.00" y2="205.00" stroke="#39d353" stroke-width="1.5"/>
+<line x1="555" y1="205" x2="555.00" y2="291.00" stroke="#39d353" stroke-width="1.5"/>
+<line x1="555" y1="205" x2="469.00" y2="205.00" stroke="#39d353" stroke-width="1.5"/>
+<polygon points="555.00,204.14 555.86,205.00 555.00,212.74 479.32,205.00" fill="#39d353" fill-opacity="0.22" stroke="#39d353" stroke-width="2"/>
+<circle cx="555.00" cy="204.14" r="5" fill="#39d353" fill-opacity="0.25"/>
+<circle cx="555.00" cy="204.14" r="2.8" fill="#c9ffd4"/>
+<circle cx="555.86" cy="205.00" r="5" fill="#39d353" fill-opacity="0.25"/>
+<circle cx="555.86" cy="205.00" r="2.8" fill="#c9ffd4"/>
+<circle cx="555.00" cy="212.74" r="5" fill="#39d353" fill-opacity="0.25"/>
+<circle cx="555.00" cy="212.74" r="2.8" fill="#c9ffd4"/>
+<circle cx="479.32" cy="205.00" r="5" fill="#39d353" fill-opacity="0.25"/>
+<circle cx="479.32" cy="205.00" r="2.8" fill="#c9ffd4"/>
+<text x="555" y="75" font-size="11" fill="#8b949e" text-anchor="middle">1%</text>
+<text x="555" y="88" font-size="11" fill="#8b949e" text-anchor="middle">Code review</text>
+<text x="654" y="202" font-size="11" fill="#8b949e" text-anchor="start">1%</text>
+<text x="654" y="217" font-size="11" fill="#8b949e" text-anchor="start">Issues</text>
+<text x="555" y="342" font-size="11" fill="#8b949e" text-anchor="middle">9%</text>
+<text x="555" y="329" font-size="11" fill="#8b949e" text-anchor="middle">Pull requests</text>
+<text x="456" y="202" font-size="11" fill="#8b949e" text-anchor="end">88%</text>
+<text x="456" y="217" font-size="11" fill="#8b949e" text-anchor="end">Commits</text>
+<circle cx="555" cy="205" r="2.5" fill="#c9ffd4"/>
 </svg>
