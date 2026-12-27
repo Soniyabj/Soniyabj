@@ -153,6 +153,16 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ---
 
+
+
+
+## 📊 GitHub Activity Overview
+
+<p align="center">
+  <img src="assets/github-activity-radar.svg" width="600" alt="GitHub Activity Radar"/>
+</p>
+
+
 ## 💬 Developer Inspiration
 
 <p align="center">
