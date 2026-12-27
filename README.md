@@ -102,7 +102,7 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ## 📊 GitHub Statistics
 
-<div align="center">
+<div align="lest">
 
 <img
   src="https://github-readme-streak-stats.herokuapp.com/?user=soniyabj&theme=default&background=FFFFFF&border=DDDDDD&stroke=DDDDDD&ring=F08C00&fire=F08C00&currStreakNum=222222&sideNums=222222&currStreakLabel=F08C00&sideLabels=333333&dates=666666"
