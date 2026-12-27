@@ -10,6 +10,7 @@ from pathlib import Path
 # ---------------- CONFIGURATION ----------------
 
 USERNAME = "Soniyabj"
+
 TOKEN = (
     os.environ.get("GH_PROFILE_TOKEN")
     or os.environ.get("GITHUB_TOKEN")
@@ -23,7 +24,6 @@ if not TOKEN:
 end_date = datetime.now(timezone.utc)
 start_date = end_date - timedelta(days=365)
 
-# FIXED GRAPHQL QUERY
 query = """
 query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
@@ -102,15 +102,13 @@ percentages = [
 
 # ---------------- CONTRIBUTED REPOSITORIES ----------------
 
-# FIX: Repositories are directly under user,
-# NOT inside contributionsCollection.
-
 repository_data = user["repositoriesContributedTo"]
 
 repositories = repository_data["nodes"]
 repository_count = repository_data["totalCount"]
 
 visible_repositories = repositories[:8]
+
 other_count = max(
     0,
     repository_count - len(visible_repositories)
@@ -151,9 +149,6 @@ svg = [
     f'<text x="48" y="37" font-size="12" '
     f'font-weight="bold" fill="{TEXT}">'
     f'@{USERNAME}</text>',
-
-    f'<line x1="372" y1="64" x2="372" y2="326" '
-    f'stroke="{BORDER}" stroke-width="1"/>',
 
     f'<text x="16" y="94" fill="{TEXT}" '
     f'font-size="14">Activity overview</text>',
@@ -237,24 +232,11 @@ def point(angle, distance):
     )
 
 
-# Grid polygons
-for level in [0.25, 0.50, 0.75, 1.0]:
-    points = [
-        point(angle, radius * level)
-        for angle in angles
-    ]
+# ---------------- GREEN AXES ONLY ----------------
 
-    coordinates = " ".join(
-        f"{x:.2f},{y:.2f}" for x, y in points
-    )
+# No diamond grid lines.
+# Only four green axis lines.
 
-    svg.append(
-        f'<polygon points="{coordinates}" '
-        f'fill="none" stroke="{BORDER}" stroke-width="1"/>'
-    )
-
-
-# Green axes
 for angle in angles:
     x, y = point(angle, radius)
 
@@ -265,7 +247,8 @@ for angle in angles:
     )
 
 
-# Contribution polygon
+# ---------------- CONTRIBUTION POLYGON ----------------
+
 data_points = [
     point(angle, radius * value / 100)
     for angle, value in zip(angles, percentages)
@@ -282,20 +265,23 @@ svg.append(
 )
 
 
-# Contribution points
+# ---------------- GLOWING CONTRIBUTION POINTS ----------------
+
 for x, y in data_points:
+
     svg.append(
         f'<circle cx="{x:.2f}" cy="{y:.2f}" '
-        f'r="5" fill="{GREEN}" fill-opacity="0.25"/>'
+        f'r="6" fill="{GREEN}" fill-opacity="0.18"/>'
     )
 
     svg.append(
         f'<circle cx="{x:.2f}" cy="{y:.2f}" '
-        f'r="2.8" fill="#c9ffd4"/>'
+        f'r="3" fill="#c9ffd4"/>'
     )
 
 
-# Labels and percentages
+# ---------------- LABELS AND PERCENTAGES ----------------
+
 label_positions = [
     (cx, 88, "middle", "top"),
     (cx + radius + 13, cy + 4, "start", "right"),
@@ -306,6 +292,7 @@ label_positions = [
 for i, (label, percentage) in enumerate(
     zip(labels, percentages)
 ):
+
     x, y, anchor, position = label_positions[i]
 
     if position == "top":
@@ -333,10 +320,11 @@ for i, (label, percentage) in enumerate(
     )
 
 
-# Center point
+# ---------------- CENTER POINT ----------------
+
 svg.append(
     f'<circle cx="{cx}" cy="{cy}" '
-    f'r="2.5" fill="#c9ffd4"/>'
+    f'r="3" fill="#c9ffd4"/>'
 )
 
 # ---------------- CLOSE SVG ----------------
