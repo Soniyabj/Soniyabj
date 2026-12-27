@@ -23,6 +23,7 @@ if not TOKEN:
 end_date = datetime.now(timezone.utc)
 start_date = end_date - timedelta(days=365)
 
+# FIXED GRAPHQL QUERY
 query = """
 query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
@@ -31,16 +32,16 @@ query($login: String!, $from: DateTime!, $to: DateTime!) {
       totalPullRequestContributions
       totalIssueContributions
       totalPullRequestReviewContributions
-      repositoriesContributedTo(
-        first: 100
-        includeUserRepositories: true
-        contributionTypes: [COMMIT, PULL_REQUEST, ISSUE, REPOSITORY]
-      ) {
-        totalCount
-        nodes {
-          nameWithOwner
-          url
-        }
+    }
+
+    repositoriesContributedTo(
+      first: 100
+      privacy: PUBLIC
+    ) {
+      totalCount
+      nodes {
+        nameWithOwner
+        url
       }
     }
   }
@@ -70,12 +71,16 @@ with urllib.request.urlopen(request, timeout=30) as response:
     result = json.loads(response.read())
 
 if result.get("errors"):
-    raise RuntimeError(json.dumps(result["errors"], indent=2))
+    raise RuntimeError(
+        json.dumps(result["errors"], indent=2)
+    )
 
 user = result["data"]["user"]
 
 if user is None:
-    raise RuntimeError(f"GitHub user {USERNAME} was not found.")
+    raise RuntimeError(
+        f"GitHub user {USERNAME} was not found."
+    )
 
 stats = user["contributionsCollection"]
 
@@ -97,19 +102,25 @@ percentages = [
 
 # ---------------- CONTRIBUTED REPOSITORIES ----------------
 
-repository_data = stats["repositoriesContributedTo"]
+# FIX: Repositories are directly under user,
+# NOT inside contributionsCollection.
+
+repository_data = user["repositoriesContributedTo"]
+
 repositories = repository_data["nodes"]
 repository_count = repository_data["totalCount"]
 
 visible_repositories = repositories[:8]
-other_count = max(0, repository_count - len(visible_repositories))
+other_count = max(
+    0,
+    repository_count - len(visible_repositories)
+)
 
 # ---------------- SVG DESIGN ----------------
 
 WIDTH = 745
 HEIGHT = 342
 
-# GitHub dark theme
 BACKGROUND = "#0d1117"
 BORDER = "#30363d"
 TEXT = "#c9d1d9"
@@ -123,32 +134,30 @@ svg = [
     f'width="{WIDTH}" height="{HEIGHT}" '
     f'viewBox="0 0 {WIDTH} {HEIGHT}">',
 
-    # Main panel
-    f'<rect x="1" y="1" width="{WIDTH-2}" height="{HEIGHT-2}" '
-    f'rx="7" fill="{BACKGROUND}" stroke="{BORDER}"/>',
+    f'<rect x="1" y="1" width="{WIDTH-2}" '
+    f'height="{HEIGHT-2}" rx="7" '
+    f'fill="{BACKGROUND}" stroke="{BORDER}"/>',
 
-    # Hireprise-style header badge
     f'<rect x="16" y="17" width="102" height="32" '
     f'rx="6" fill="{BACKGROUND}" stroke="{BORDER}"/>',
 
-    f'<circle cx="32" cy="33" r="10" fill="#161b22" '
-    f'stroke="{BORDER}"/>',
+    f'<circle cx="32" cy="33" r="10" '
+    f'fill="#161b22" stroke="{BORDER}"/>',
 
-    f'<text x="32" y="37" font-size="12" text-anchor="middle" '
-    f'fill="{TEXT}" font-weight="bold">S</text>',
+    f'<text x="32" y="37" font-size="12" '
+    f'text-anchor="middle" fill="{TEXT}" '
+    f'font-weight="bold">S</text>',
 
     f'<text x="48" y="37" font-size="12" '
-    f'font-weight="bold" fill="{TEXT}">@{USERNAME}</text>',
+    f'font-weight="bold" fill="{TEXT}">'
+    f'@{USERNAME}</text>',
 
-    # Vertical divider
     f'<line x1="372" y1="64" x2="372" y2="326" '
     f'stroke="{BORDER}" stroke-width="1"/>',
 
-    # Left heading
     f'<text x="16" y="94" fill="{TEXT}" '
     f'font-size="14">Activity overview</text>',
 
-    # Contribution description
     f'<text x="16" y="122" fill="{MUTED}" '
     f'font-size="11">Contributed to</text>'
 ]
@@ -166,6 +175,7 @@ def add_repository_link(name, url, x, y):
         f'</a>'
     )
 
+
 if visible_repositories:
     y = 151
 
@@ -173,14 +183,13 @@ if visible_repositories:
         name = repo["nameWithOwner"]
         url = repo["url"]
 
-        # Keep repository names readable in the panel.
         display_name = name
+
         if len(display_name) > 43:
             display_name = display_name[:40] + "..."
 
         add_repository_link(display_name, url, 35, y)
 
-        # Small repository bullet
         svg.append(
             f'<circle cx="22" cy="{y-4}" r="2.5" '
             f'fill="{MUTED}"/>'
@@ -206,7 +215,6 @@ cx = 555
 cy = 205
 radius = 86
 
-# Order: top, right, bottom, left
 angles = [
     -math.pi / 2,
     0,
@@ -221,11 +229,13 @@ labels = [
     "Commits"
 ]
 
+
 def point(angle, distance):
     return (
         cx + distance * math.cos(angle),
         cy + distance * math.sin(angle)
     )
+
 
 # Grid polygons
 for level in [0.25, 0.50, 0.75, 1.0]:
@@ -243,6 +253,7 @@ for level in [0.25, 0.50, 0.75, 1.0]:
         f'fill="none" stroke="{BORDER}" stroke-width="1"/>'
     )
 
+
 # Green axes
 for angle in angles:
     x, y = point(angle, radius)
@@ -252,6 +263,7 @@ for angle in angles:
         f'x2="{x:.2f}" y2="{y:.2f}" '
         f'stroke="{GREEN}" stroke-width="1.5"/>'
     )
+
 
 # Contribution polygon
 data_points = [
@@ -269,18 +281,21 @@ svg.append(
     f'stroke="{GREEN}" stroke-width="2"/>'
 )
 
-# Glowing contribution points
+
+# Contribution points
 for x, y in data_points:
     svg.append(
         f'<circle cx="{x:.2f}" cy="{y:.2f}" '
         f'r="5" fill="{GREEN}" fill-opacity="0.25"/>'
     )
+
     svg.append(
         f'<circle cx="{x:.2f}" cy="{y:.2f}" '
         f'r="2.8" fill="#c9ffd4"/>'
     )
 
-# Axis labels and actual percentages
+
+# Labels and percentages
 label_positions = [
     (cx, 88, "middle", "top"),
     (cx + radius + 13, cy + 4, "start", "right"),
@@ -317,12 +332,15 @@ for i, (label, percentage) in enumerate(
         f'text-anchor="{anchor}">{label}</text>'
     )
 
+
 # Center point
 svg.append(
-    f'<circle cx="{cx}" cy="{cy}" r="2.5" fill="#c9ffd4"/>'
+    f'<circle cx="{cx}" cy="{cy}" '
+    f'r="2.5" fill="#c9ffd4"/>'
 )
 
-# Close SVG
+# ---------------- CLOSE SVG ----------------
+
 svg.append("</svg>")
 
 # ---------------- SAVE FILE ----------------
@@ -330,7 +348,10 @@ svg.append("</svg>")
 output = Path("assets/github-activity-radar.svg")
 output.parent.mkdir(parents=True, exist_ok=True)
 
-output.write_text("\n".join(svg), encoding="utf-8")
+output.write_text(
+    "\n".join(svg),
+    encoding="utf-8"
+)
 
 print("GitHub Activity Overview generated successfully!")
 print("Repositories:", repository_count)
