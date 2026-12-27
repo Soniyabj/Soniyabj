@@ -166,13 +166,15 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ---
 
-## 📊 GitHub Activity Overview
+---
+
+## 📅 GitHub Contribution Activity
 
 <p align="center">
   <img
-    src="assets/github-activity-radar.svg"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=soniyabj&theme=tokyo-night&hide_border=true"
     width="100%"
-    alt="GitHub Activity Overview"
+    alt="GitHub Contribution Activity"
   />
 </p>
 
