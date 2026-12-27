@@ -102,13 +102,14 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=soniyabj&theme=tokyonight&hide_border=true"
-    width="75%"
-    alt="GitHub Streak"
-  />
-</p> 
+<div align="center">
+
+<img
+  src="https://github-readme-streak-stats.herokuapp.com/?user=soniyabj&theme=default&background=FFFFFF&border=DDDDDD&stroke=DDDDDD&ring=F08C00&fire=F08C00&currStreakNum=222222&sideNums=222222&currStreakLabel=F08C00&sideLabels=333333&dates=666666"
+  alt="GitHub Streak Stats"
+/>
+
+</div>
 
 <!-- <p align="center">
   <img
