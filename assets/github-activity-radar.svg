@@ -4,7 +4,6 @@
 <circle cx="32" cy="33" r="10" fill="#161b22" stroke="#30363d"/>
 <text x="32" y="37" font-size="12" text-anchor="middle" fill="#c9d1d9" font-weight="bold">S</text>
 <text x="48" y="37" font-size="12" font-weight="bold" fill="#c9d1d9">@Soniyabj</text>
-<line x1="372" y1="64" x2="372" y2="326" stroke="#30363d" stroke-width="1"/>
 <text x="16" y="94" fill="#c9d1d9" font-size="14">Activity overview</text>
 <text x="16" y="122" fill="#8b949e" font-size="11">Contributed to</text>
 <a xlink:href="https://github.com/jantimon/html-webpack-plugin" target="_blank"><text x="35" y="151" font-size="11" fill="#58a6ff">jantimon/html-webpack-plugin</text></a>
@@ -19,30 +18,26 @@
 <circle cx="22" cy="231" r="2.5" fill="#8b949e"/>
 <a xlink:href="https://github.com/kit29-25bad132/Smart_Event_Management" target="_blank"><text x="35" y="256" font-size="11" fill="#58a6ff">kit29-25bad132/Smart_Event_Management</text></a>
 <circle cx="22" cy="252" r="2.5" fill="#8b949e"/>
-<polygon points="555.00,183.50 576.50,205.00 555.00,226.50 533.50,205.00" fill="none" stroke="#30363d" stroke-width="1"/>
-<polygon points="555.00,162.00 598.00,205.00 555.00,248.00 512.00,205.00" fill="none" stroke="#30363d" stroke-width="1"/>
-<polygon points="555.00,140.50 619.50,205.00 555.00,269.50 490.50,205.00" fill="none" stroke="#30363d" stroke-width="1"/>
-<polygon points="555.00,119.00 641.00,205.00 555.00,291.00 469.00,205.00" fill="none" stroke="#30363d" stroke-width="1"/>
 <line x1="555" y1="205" x2="555.00" y2="119.00" stroke="#39d353" stroke-width="1.5"/>
 <line x1="555" y1="205" x2="641.00" y2="205.00" stroke="#39d353" stroke-width="1.5"/>
 <line x1="555" y1="205" x2="555.00" y2="291.00" stroke="#39d353" stroke-width="1.5"/>
 <line x1="555" y1="205" x2="469.00" y2="205.00" stroke="#39d353" stroke-width="1.5"/>
-<polygon points="555.00,204.14 555.86,205.00 555.00,212.74 479.32,205.00" fill="#39d353" fill-opacity="0.22" stroke="#39d353" stroke-width="2"/>
-<circle cx="555.00" cy="204.14" r="5" fill="#39d353" fill-opacity="0.25"/>
-<circle cx="555.00" cy="204.14" r="2.8" fill="#c9ffd4"/>
-<circle cx="555.86" cy="205.00" r="5" fill="#39d353" fill-opacity="0.25"/>
-<circle cx="555.86" cy="205.00" r="2.8" fill="#c9ffd4"/>
-<circle cx="555.00" cy="212.74" r="5" fill="#39d353" fill-opacity="0.25"/>
-<circle cx="555.00" cy="212.74" r="2.8" fill="#c9ffd4"/>
-<circle cx="479.32" cy="205.00" r="5" fill="#39d353" fill-opacity="0.25"/>
-<circle cx="479.32" cy="205.00" r="2.8" fill="#c9ffd4"/>
+<polygon points="555.00,204.14 555.86,205.00 555.00,212.74 478.46,205.00" fill="#39d353" fill-opacity="0.22" stroke="#39d353" stroke-width="2"/>
+<circle cx="555.00" cy="204.14" r="6" fill="#39d353" fill-opacity="0.18"/>
+<circle cx="555.00" cy="204.14" r="3" fill="#c9ffd4"/>
+<circle cx="555.86" cy="205.00" r="6" fill="#39d353" fill-opacity="0.18"/>
+<circle cx="555.86" cy="205.00" r="3" fill="#c9ffd4"/>
+<circle cx="555.00" cy="212.74" r="6" fill="#39d353" fill-opacity="0.18"/>
+<circle cx="555.00" cy="212.74" r="3" fill="#c9ffd4"/>
+<circle cx="478.46" cy="205.00" r="6" fill="#39d353" fill-opacity="0.18"/>
+<circle cx="478.46" cy="205.00" r="3" fill="#c9ffd4"/>
 <text x="555" y="75" font-size="11" fill="#8b949e" text-anchor="middle">1%</text>
 <text x="555" y="88" font-size="11" fill="#8b949e" text-anchor="middle">Code review</text>
 <text x="654" y="202" font-size="11" fill="#8b949e" text-anchor="start">1%</text>
 <text x="654" y="217" font-size="11" fill="#8b949e" text-anchor="start">Issues</text>
 <text x="555" y="342" font-size="11" fill="#8b949e" text-anchor="middle">9%</text>
 <text x="555" y="329" font-size="11" fill="#8b949e" text-anchor="middle">Pull requests</text>
-<text x="456" y="202" font-size="11" fill="#8b949e" text-anchor="end">88%</text>
+<text x="456" y="202" font-size="11" fill="#8b949e" text-anchor="end">89%</text>
 <text x="456" y="217" font-size="11" fill="#8b949e" text-anchor="end">Commits</text>
-<circle cx="555" cy="205" r="2.5" fill="#c9ffd4"/>
+<circle cx="555" cy="205" r="3" fill="#c9ffd4"/>
 </svg>
