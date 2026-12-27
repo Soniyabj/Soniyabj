@@ -184,14 +184,16 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ---
 
+---
+
 ## 📊 GitHub Activity Overview
 
 <p align="center">
   <img
-    src="assets/github-activity-radar.svg"
+    src="https://raw.githubusercontent.com/Soniyabj/Soniyabj/main/assets/github-activity-radar.svg?v=2"
     width="100%"
     alt="GitHub Activity Overview"
   />
 </p>
 
-</div>
+---
