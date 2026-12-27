@@ -156,7 +156,7 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ---
 
-## 📊 GitHub Activity Overview
+<!-- ## 📊 GitHub Activity Overview
 
 <p align="center">
   <img
@@ -164,13 +164,10 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
     width="100%"
     alt="GitHub Activity Overview"
   />
-</p>
+</p> -->
 
 ---
 
-
-------
-## ☕ Support
 
 <div align="center">
 
@@ -183,5 +180,17 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ### ✨ Learn. Build. Innovate. Repeat.
 *Learning continuously, building consistently, and growing every day.*
+
+---
+
+## 📊 GitHub Activity Overview
+
+<p align="center">
+  <img
+    src="assets/github-activity-radar.svg"
+    width="100%"
+    alt="GitHub Activity Overview"
+  />
+</p>
 
 </div>
