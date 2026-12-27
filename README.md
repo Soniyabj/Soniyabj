@@ -151,29 +151,7 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
   />
 </p>
 
----
-
-
-
-
-## 📊 GitHub Activity Overview
-
-<p align="center">
-  <img src="assets/github-activity-radar.svg" width="600" alt="GitHub Activity Radar"/>
-</p>
-
-
-## 💬 Developer Inspiration
-
-<p align="center">
-  <img
-    src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"
-    alt="Developer Quote"
-  />
-</p>
-
----
-
+------
 ## ☕ Support
 
 <div align="center">
@@ -183,6 +161,21 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 </a>
 
 </div>
+
+
+
+---
+
+## 📊 GitHub Activity Overview
+
+<p align="center">
+  <img
+    src="assets/github-activity-radar.svg"
+    width="100%"
+    alt="GitHub Activity Overview"
+  />
+</p>
+
 
 
 <div align="center">
