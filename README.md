@@ -24,11 +24,11 @@
 
 ## 👩‍💻 About Me
 
-- 🔭 Currently working on **Agentic AI for Smart Event Management Operations**
-- 🌱 Exploring **Artificial Intelligence, Full-Stack Development and Cloud Computing**
-- 📝 Sharing my learning journey on my [Personal Blog (sbjinsights) ](https://sbjinsights.blogspot.com/)
-- 💡 Interested in building practical software solutions and learning new technologies
-- 📫 Contact: **soniyabj99@gmail.com**
+- Currently working on **Agentic AI for Smart Event Management Operations**
+- Exploring **Artificial Intelligence, Full-Stack Development and Cloud Computing**
+- Sharing my learning journey on my [Personal Blog (sbjinsights) ](https://sbjinsights.blogspot.com/)
+- Interested in building practical software solutions and learning new technologies
+- Contact: **soniyabj99@gmail.com**
 
 ---
 
