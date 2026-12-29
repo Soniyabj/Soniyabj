@@ -22,7 +22,7 @@
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
 - Currently working on **Agentic AI for Smart Event Management Operations**
 - Exploring **Artificial Intelligence, Full-Stack Development and Cloud Computing**
@@ -33,7 +33,7 @@
 ---
 
 
-## 🌐 Connect With Me
+## Connect With Me
 
 <div align="left">
 
@@ -57,7 +57,7 @@
 
 ---
 
-## 🛠️ Languages & Technologies
+## Languages & Technologies
 
 **Programming Languages**
 
@@ -91,7 +91,7 @@
 
 ---
 
-## 📝 Latest Blog Posts
+## Latest Blog Posts
 
 <!-- BLOG-POST-LIST:START -->
 <!-- BLOG-POST-LIST:END -->
@@ -100,7 +100,7 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ---
 
-## 📊 GitHub Statistics
+## GitHub Statistics
 
 <div align="lest">
 
@@ -126,7 +126,7 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ---
 
-## 📈 GitHub Activity Graph
+## GitHub Activity Graph
 
 <p align="center">
   <img
@@ -138,7 +138,7 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ---
 
-## 🏆 GitHub Achievements
+## GitHub Achievements
 
 <p align="center">
   <i>A showcase of my open-source contributions and GitHub journey.</i>
@@ -186,7 +186,7 @@ Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/).
 
 ---
 
-## 📊 GitHub Activity Overview
+## GitHub Activity Overview
 
 <p align="center">
   <img
