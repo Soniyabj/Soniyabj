@@ -89,7 +89,6 @@
   <img src="https://skillicons.dev/icons?i=android,selenium" alt="Other Technologies"/>
 </p>
 
----
 <!-- 
 ## Latest Blog Posts
 
@@ -98,7 +97,6 @@
 
 <!-- Read more on my [Personal Blog sbjinsights](https://sbjinsights.blogspot.com/). --> -->
 
----
 
 ## GitHub Statistics
 
